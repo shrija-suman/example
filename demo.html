@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+pwd<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CampusConnect – Events Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+:root {
+  --primary: #0692c5;
+  --accent: #38b5e2;
+  --bg : #c7edff ;
+  --card-bg: #ffffff;
+  --text-dark: #0a2e74;
+  --text-light: #475569;
+} 
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+body {
+  background: linear-gradient(270deg, #c9eeff, #000b2b, #182e64);
+  background-size: 600% 600%;
+  animation: gradientShift 20s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+    /* PAGE */
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 48px 24px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+      animation: fadeSlide 0.8s ease-out forwards;
+    }
+
+    p.subtitle {
+      color: var(--text-light);
+      margin-bottom: 40px;
+      animation: fadeSlide 0.8s ease-out forwards;
+      animation-delay: 0.1s;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+
+    /* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.70); /* white with 85% opacity */
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.5s ease;
+  animation: fadeSlide 0.8s ease-out forwards;
+}
+
+
+
+
+
+    .card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 20px 50px rgba(6,146,197,0.25),
+    0 0 20px rgba(56,181,226,0.35);
+}
+
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      border-radius: 999px;
+      background: rgba(108,180,238,0.15);
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      margin: 10px 0;
+      font-size: 1.2rem;
+      color: var(--text-dark);
+      transition: color 0.3s ease;
+      background: linear-gradient(90deg, #000b2b, #177eae, #f213a8); /* inverted colors */
+      background-size: 600% 600%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: textShift 20s ease infinite;
+}
+
+@keyframes textShift {
+  0% { background-position: 100% 50%; }
+  50% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+
+      
+    }
+
+    .card:hover h3 {
+      color: var(--accent);
+    }
+
+    .info {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      font-weight: 600;
+      background: var(--accent);
+      color: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 0.4px;
+      
+    }
+
+    button:hover {
+  transform: scale(1.04);
+  box-shadow:
+    0 0 15px rgba(104, 208, 246, 0.6),
+    0 10px 30px rgba(6,146,197,0.35);
+}
+
+
+    /* ANIMATIONS */
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Campus Events ✨</h1>
+    <p class="subtitle">A tiny demo just for you — same vibe, same love 💗</p>
+
+    <div class="grid">
+  <!-- CARD 1 -->
+  <div class="card">
+    <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg" />
+    <div class="content">
+      <span class="badge">Technical</span>
+      <h3>Hack the Future</h3>
+      <p class="info">📅 15 March · 📍 Main Auditorium</p>
+      <button>Register</button>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card" style="animation-delay: 0.1s">
+    <img src="https://images.pexels.com/photos/1190298/pexels-photo-1190298.jpeg" />
+    <div class="content">
+      <span class="badge">Cultural</span>
+      <h3>Spring Fest Night</h3>
+      <p class="info">📅 22 March · 📍 Open Grounds</p>
+      <button>Register</button>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card" style="animation-delay: 0.2s">
+    <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg" />
+    <div class="content">
+      <span class="badge">Academic</span>
+      <h3>Career Guidance Talk</h3>
+      <p class="info">📅 30 March · 📍 Seminar Hall</p>
+      <button>Register</button>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="card" style="animation-delay: 0.3s">
+    <img src="https://images.pexels.com/photos/3182773/pexels-photo-3182773.jpeg" />
+    <div class="content">
+      <span class="badge">Sports</span>
+      <h3>Inter-College Football</h3>
+      <p class="info">📅 5 April · 📍 Sports Ground</p>
+      <button>Register</button>
+    </div>
+  </div>
+
+  <!-- CARD 5 -->
+  <div class="card" style="animation-delay: 0.4s">
+    <img src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg" />
+    <div class="content">
+      <span class="badge">Social</span>
+      <h3>Community Clean-Up Drive</h3>
+      <p class="info">📅 10 April · 📍 City Park</p>
+      <button>Register</button>
+    </div>
+  </div>
+
+  <!-- CARD 6 -->
+  <div class="card" style="animation-delay: 0.5s">
+    <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg" />
+    <div class="content">
+      <span class="badge">Workshop</span>
+      <h3>UI/UX Design Bootcamp</h3>
+      <p class="info">📅 18 April · 📍 Design Lab</p>
+      <button>Register</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>
